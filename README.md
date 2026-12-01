@@ -13,3 +13,5 @@
 - create a post via the admin panel - then go to /blog - select it and you should see sth like this:
 
 ![Blog post example](blog-screenshot.png)
+
+copilot was used to push the image made lol too lazy to do it my self hhhhhhhhhhhhhhhh
