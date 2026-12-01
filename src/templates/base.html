@@ -1,0 +1,17 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="stylesheet" href="{% static 'blog/style.css' %}">
+</head>
+<body>
+    <h1 class="title">Hello there! 👋</h1>
+    <h3 class="subtitle">Here are the latest blogs:</h3>
+    {% block content %}
+
+    {% endblock %}
+</body>
+</html>

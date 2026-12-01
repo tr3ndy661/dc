@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+    {% block content %}
+    {% for content in posts %}
+    <a href="{% url 'detail' post_id=content.id %}">
+        <div class="container">
+            <h4>{{content.title}}</h4> <small>{{content.created_at}}</small>
+                <!-- <p>{{content.content}}</p> -->
+                <small class="user">{{content.user}}</small>
+        </div>
+    </a>
+    {% endfor %}
+    {% endblock %}

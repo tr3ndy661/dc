@@ -1,0 +1,6 @@
+from django.urls import path
+from . import views
+urlpatterns = [
+    path('', views.index, name='index'),
+    path('post_detail/<int:post_id>/', views.post_details, name='detail'),
+]
